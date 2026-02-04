@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>BT03: Đồng hồ đếm ngược</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header><nav><ul><li><a href="index.html">Trang chủ</a></li><li><a href="baitap01.html">BT01</a></li><li><a href="baitap02.html">BT02</a></li><li><a href="baitap03.html" style="color: yellow;">BT03</a></li><li><a href="https://thanhtringuyen731-ux.github.io/memory-card-game/">BT14</a></li></ul></nav></header>
+
+    <main class="container" style="text-align: center;">
+        <h2>Ưu đãi sẽ hết hạn sau:</h2>
+        <div id="timer">10:00</div>
+        <p style="margin-top: 20px; color: #666;">Hệ thống sẽ tự động đóng đơn hàng khi thời gian kết thúc.</p>
+        <button onclick="location.reload()" style="margin-top: 20px; padding: 10px 20px; border-radius: 20px; border: 1px solid #ccc; cursor: pointer;">Đặt lại thời gian</button>
+    </main>
+
+    <script src="js/script.js"></script>
+    <script>
+        // Tự động chạy đồng hồ khi vào trang
+        window.onload = startTimer;
+    </script>
+</body>
+</html>

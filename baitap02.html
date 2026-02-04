@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>BT02: Đăng ký thành viên</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header><nav><ul><li><a href="index.html">Trang chủ</a></li><li><a href="baitap01.html">BT01</a></li><li><a href="baitap02.html" style="color: yellow;">BT02</a></li><li><a href="baitap03.html">BT03</a></li><li><a href="https://thanhtringuyen731-ux.github.io/memory-card-game/">BT14</a></li></ul></nav></header>
+
+    <main class="container">
+        <h2 style="text-align: center;">Đăng ký tài khoản</h2>
+        <form id="registerForm" onsubmit="handleRegister(event)">
+            <label>Họ và tên:</label>
+            <input type="text" id="fullname" required placeholder="Nhập tên của bạn">
+            
+            <label>Email:</label>
+            <input type="email" id="email" required placeholder="example@gmail.com">
+            
+            <label>Mật khẩu:</label>
+            <input type="password" id="pass" required placeholder="Ít nhất 8 ký tự (A, a, 1)">
+            
+            <label style="display: flex; align-items: center; gap: 10px;">
+                <input type="checkbox" id="agree" style="width: auto;"> Tôi đồng ý với điều khoản dịch vụ
+            </label>
+            
+            <button type="submit" style="background: #27ae60; color: white; border: none; padding: 12px; cursor: pointer; border-radius: 5px;">ĐĂNG KÝ NGAY</button>
+        </form>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
